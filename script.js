@@ -1,8 +1,27 @@
 const newsletterButton = document.querySelector(".newsletter-button");
 const newsletterDialog = document.querySelector("#newsletter-dialog");
 const newsletterClose = document.querySelector(".newsletter-close");
-newsletterButton.addEventListener("click", () => {
-    newsletterDialog.showModal();
+newsletterButton.addEventListener("click", (event) => {
+    if (newsletterDialog.open ||
+        newsletterButton.classList.contains("is-activating")) return;
+
+    const touchActivation = event.pointerType === "touch" ||
+        (event.detail > 0 &&
+            window.matchMedia("(hover: none) and (pointer: coarse)").matches);
+    const reduceMotion =
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (!touchActivation || reduceMotion) {
+        newsletterDialog.showModal();
+        return;
+    }
+
+    newsletterButton.classList.add("is-activating");
+
+    setTimeout(() => {
+        newsletterDialog.showModal();
+        newsletterButton.classList.remove("is-activating");
+    }, 280);
 });
 
 newsletterClose.addEventListener("click", () => {
@@ -115,6 +134,7 @@ const publicationClose = document.querySelector(".publication-close");
 const previewImage = document.querySelector(".publication-preview-image");
 const previewTitle = document.querySelector("#publication-preview-title");
 const previewAuthor = document.querySelector(".publication-preview-author");
+const previewDescription = document.querySelector(".publication-preview-description");
 
 const publicationButtons =
     document.querySelectorAll(".publication-image");
@@ -133,6 +153,8 @@ publicationButtons.forEach((button) => {
 
         previewAuthor.textContent =
             figure.querySelector("figcaption p").textContent;
+
+        previewDescription.textContent = figure.dataset.description || "";
 
         publicationDialog.showModal();
     });
