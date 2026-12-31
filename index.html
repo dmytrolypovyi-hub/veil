@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veil — Poetry, in Print and Beyond</title>
+    <meta name="description" content="Veil is a self-initiated independent publishing and cultural platform concept exploring poetry, contemporary visual culture, publications and creative programmes.">
+    <meta name="theme-color" content="#FAFAFA">
+    <meta property="og:title" content="Veil — Poetry, in Print and Beyond">
+    <meta property="og:description" content="An independent publishing and cultural platform concept exploring poetry and contemporary visual culture.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="Assets/Images/veil-mark.svg">
+    <link rel="preload" href="Assets/Fonts/OverusedGrotesk-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <button class="logo-button" type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="site-menu"
+                aria-haspopup="dialog">
+
+            <img src="Assets/Images/veil-mark.svg"
+                width="115" alt="Veil">
+
+        </button>
+    </header>
+    <dialog class="site-menu" id="site-menu"
+            aria-label="Veil navigation">
+
+        <button class="site-menu-logo" type="button"
+            aria-label="Close navigation">
+
+            <img src="Assets/Images/veil-mark.svg" alt="">
+
+        </button>
+
+        <button class="site-menu-close" type="button"
+                aria-label="Close navigation" autofocus>
+            ×
+        </button>
+
+        <nav class="site-menu-links">
+            <a href="#publications">Publications</a>
+            <a href="#programme">Programme</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </dialog>
+    <main>
+        <section class="hero" id="about" aria-labelledby="hero-title">
+            <h1 class="hero-title" id="hero-title">
+                <span class="hero-line">
+                    <span class="hero-line-inner">POETRY, IN</span>
+                </span>
+                <span class="hero-line">
+                    <span class="hero-line-inner">PRINT AND</span>
+                </span>
+                <span class="hero-line">
+                    <span class="hero-line-inner">BEYOND</span>
+                </span>
+            </h1>
+            <button class="hero-image" type="button"
+                    aria-label="Show book spread" aria-pressed="false">
+                <span class="hero-image-inner">
+                    <img class="hero-cover"
+                        src="Assets/Images/hero-cover.webp"
+                        alt="A Dream Within a Dream publication" fetchpriority="high" decoding="async">
+                    <img class="hero-spread"
+                        src="Assets/Images/hero-spread.webp"
+                        alt="Open spread of A Dream Within a Dream" decoding="async">
+                </span>
+
+            </button>
+            <p class="hero-copy">
+                <span class="hero-copy-inner">
+                    Veil is an independent publisher and cultural platform based in Berlin, exploring poetry and contemporary visual culture through limited-edition publications, digital works, readings and collaborative projects.
+                </span>
+            </p>
+            <button class="newsletter-button" type="button" aria-haspopup="dialog" aria-controls="newsletter-dialog">
+                Sign up for our newsletter <span class="button-arrow" aria-hidden="true"></span>
+            </button>
+        </section>
+        <section class="publications" id="publications">
+            <h2 class="section-title">Publications</h2>
+            <div class="publication-gallery">
+
+                <figure class="publication publication-1">
+                    <button class="publication-image" type="button" aria-haspopup="dialog" aria-controls="publication-dialog"
+                            aria-label="View A Dream Within a Dream">
+
+                        <img src="Assets/Images/publications_vol001.webp"
+                            alt="Open spread of A Dream Within a Dream"
+                            loading="lazy" decoding="async">
+
+                        <span class="publication-hover-label"
+                            aria-hidden="true">VIEW</span>
+                    </button>
+
+                    <figcaption>
+                        <h3>V001 - A Dream Within a Dream</h3>
+                        <p class="muted">Edgar Allan Poe</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="publication publication-2">
+                    <button class="publication-image" type="button" aria-haspopup="dialog" aria-controls="publication-dialog"
+                            aria-label="View The Space Between">
+
+                        <img src="Assets/Images/publications_vol002.webp"
+                            alt="Cover of The Space Between"
+                            loading="lazy" decoding="async">
+
+                        <span class="publication-hover-label"
+                            aria-hidden="true">VIEW</span>
+                    </button>
+
+                    <figcaption>
+                        <h3>V002 - The Space Between</h3>
+                        <p class="muted">Emily Dickinson</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="publication publication-3">
+                    <button class="publication-image" type="button" aria-haspopup="dialog" aria-controls="publication-dialog"
+                            aria-label="View What Remains">
+
+                        <img src="Assets/Images/publications_vol003.webp"
+                            alt="Open spread of What Remains"
+                            loading="lazy" decoding="async">
+
+                        <span class="publication-hover-label"
+                            aria-hidden="true">VIEW</span>
+                    </button>
+
+                    <figcaption>
+                        <h3>V003 - What Remains</h3>
+                        <p class="muted">Christina Rossetti</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+        <section class="programme" id="programme">
+            <h2 class="section-title">Programme</h2>
+            <div class="programme-list">
+                <article>
+                    <img src="Assets/Images/romain-water-1bh8rln6VxU-unsplash.webp" alt="Black-and-white close-up of a mouth" width="465" loading="lazy" decoding="async">
+                    <div class="event-info">
+                        <p>
+                            Readings<br>
+                            -<br>
+                            AFTER THE VOICE<br>
+                            -<br>
+                            <span class="muted">Berlin, Germany</span><br>
+                            -<br>
+                            <span class="muted">Pay what you can</span>
+                        </p>
+
+                        <p>
+                            An intimate evening bringing together contemporary poetry, spoken word and experimental sound. Through live readings and improvised compositions, the programme explores the relationship between language, rhythm and silence, considering what happens to a text when it leaves the printed page.
+                        </p>
+                    </div>
+                </article>
+                <article>
+                    <img src="Assets/Images/alejandra-rios-j1xHNw0zF4g-unsplash.webp" alt="Open printed publication on a worktable" width="465" loading="lazy" decoding="async">
+                    <div class="event-info">
+                        <p>
+                            Workshops<br>
+                            -<br>
+                            ON PAPER<br>
+                            -<br>
+                            <span class="muted">Berlin, Germany</span><br>
+                            -<br>
+                            <span class="muted">10 EUR, Materials included</span>
+                        </p>
+
+                        <p>
+                            A hands-on workshop exploring the publication as a creative medium. Working with found text, typography, collage and simple binding techniques, participants will produce their own small-format publication. Open to all levels of experience, with no specialist equipment required.
+                        </p>
+                    </div>
+                </article>
+                <article>
+                    <img src="Assets/Images/fabio-tura-1yI7NJxq-iw-unsplash.webp" alt="Projected typographic artwork" width="465" class="collaboration-image" loading="lazy" decoding="async">
+                    <div class="event-info">
+                        <p>
+                            Collaborations<br>
+                            -<br>
+                            SECOND FORM<br>
+                            -<br>
+                            <span class="muted">Free admission</span>
+                        </p>
+
+                        <p>
+                            A collaborative project bringing writing and moving-image practices into dialogue. Conceived as an audiovisual interpretation of an original text, Second Form explores how language can be translated into image, movement and sound. The evening concludes with a screening and an open discussion of the creative process.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main> 
+    <footer>
+        <hr />
+        <div class="location">
+            <p>Location</p>
+            <p class="muted">Berlin, Germany</p>
+        </div>
+        <div class="project">
+            <p>Project</p>
+            <p class="muted">Self&#8209;initiated publishing concept</p>
+        </div>
+        <div class="social" id="social">
+            <p>Social</p>
+            <p class="muted">@veilonline</p>
+        </div>
+    </footer>
+    <dialog class="newsletter-dialog" id="newsletter-dialog"
+        aria-labelledby="newsletter-title">
+
+        <div class="newsletter-panel">
+
+            <button class="newsletter-close" type="button"
+                    aria-label="Close newsletter" autofocus>
+                ×
+            </button>
+
+            <h2 id="newsletter-title">STAY IN THE LOOP</h2>
+
+            <p>News from Veil, new publications and upcoming programmes.</p>
+
+            <form class="newsletter-form" method="dialog">
+
+                <label for="subscriber-name">Name</label>
+                <input id="subscriber-name" type="text" autocomplete="off" required>
+
+                <label for="subscriber-email">Email</label>
+                <input id="subscriber-email" type="email" autocomplete="off" required>
+
+                <button type="submit">Subscribe</button>
+
+                <p class="newsletter-note" role="status">
+                    Concept preview — no information is submitted.
+                </p>
+
+            </form>
+
+        </div>
+
+    </dialog>
+
+    <dialog class="publication-dialog" id="publication-dialog"
+            aria-labelledby="publication-preview-title">
+
+        <div class="publication-panel">
+
+            <button class="publication-close" type="button"
+                    aria-label="Close publication" autofocus>
+                ×
+            </button>
+
+            <img class="publication-preview-image"
+                src="Assets/Images/publications_vol001.webp"
+                alt="" loading="lazy" decoding="async">
+
+            <div class="publication-preview-caption">
+                <h2 id="publication-preview-title">Publication preview</h2>
+                <p class="publication-preview-author"></p>
+            </div>
+
+        </div>
+
+    </dialog>
+
+</body>
+</html>
